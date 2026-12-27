@@ -1,0 +1,6 @@
+【安卓 FCL 已有旧包 · 快速修复按键冲突】
+
+1. 完全退出 FCL 游戏。
+2. 用手机文件管理器把本文件夹的 options.txt 复制覆盖到：
+   /Android/data/com.tungsten.fcl/files/.minecraft/versions/噜服-双子星安卓精简版/options.txt
+3. 重新启动 FCL 进服，W/A 移动与全部功能键均 0 冲突生效。

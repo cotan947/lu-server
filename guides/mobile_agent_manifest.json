@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-27",
+  "server": {
+    "name": "噜服 Lu Server",
+    "address": "hikawa947.dns.army",
+    "port": 25565,
+    "minecraft_version": "1.20.1",
+    "mod_loader": "Forge 47.4.32",
+    "network_protocol": "IPv6 Direct",
+    "online_mode": false,
+    "whitelist_note": "Case-sensitive player ID required",
+    "login_command": "/register <pwd> <pwd> (first join) | /login <pwd> (14-day session)"
+  },
+  "packages": {
+    "launcher_package": "com.tungsten.fcl",
+    "launcher_version": "1.3.5.4",
+    "renderer_plugin_package": "com.fcl.plugin.mobileglues",
+    "renderer_plugin_version": "2.0.1.1",
+    "mobile_mod_count": 54,
+    "excluded_desktop_mods": [
+      "DistantHorizons-2.3.6-b-1.20.1-fabric-forge.jar",
+      "oculus-mc1.20.1-1.8.0.jar",
+      "colorwheel-forge-1.3.3+mc1.20.1.jar",
+      "colorwheel_patcher-forge-1.0.5+mc1.20.1.jar",
+      "voicechat-forge-1.20.1-2.6.22.jar",
+      "ImmediatelyFast-Forge-1.5.6+1.20.4.jar"
+    ]
+  },
+  "device_profiles": {
+    "snapdragon_8_elite_sm8750": {
+      "verified_devices": [
+        "OnePlus 13T (PKX110)",
+        "OnePlus 13",
+        "Xiaomi 15",
+        "iQOO 13",
+        "Realme GT7 Pro"
+      ],
+      "renderer": "MobileGlues",
+      "java_runtime": "JRE 17",
+      "ram_mb_12gb_host": 4096,
+      "ram_mb_16gb_host": 4352,
+      "jvm_args": "-XX:+UseParallelGC -XX:StringTableSize=100003",
+      "render_distance": 8,
+      "notes": "Mandatory JVM args to prevent OpenJDK 17 concurrentHashTable.inline.hpp:678 crash on Oryon ARM64."
+    },
+    "snapdragon_8gen2_8gen3_7plusgen3": {
+      "renderer": "MobileGlues",
+      "java_runtime": "JRE 17",
+      "ram_mb_12gb_host": 4096,
+      "ram_mb_16gb_host": 4608,
+      "jvm_args": "-XX:+UseParallelGC -XX:StringTableSize=100003",
+      "render_distance": 8
+    },
+    "snapdragon_865_870_or_8gb_ram": {
+      "renderer": "MobileGlues",
+      "java_runtime": "JRE 17",
+      "ram_mb_8gb_host": 3456,
+      "ram_mb_12gb_host": 4096,
+      "jvm_args": "-XX:+UseSerialGC -XX:StringTableSize=100003",
+      "render_distance": 6,
+      "notes": "UseSerialGC reduces native memory overhead on 8GB Android devices to prevent LMK kills."
+    },
+    "mediatek_dimensity_mali": {
+      "renderer": "MobileGlues (fallback: LTW)",
+      "java_runtime": "JRE 17",
+      "ram_mb_12gb_host": 4096,
+      "ram_mb_16gb_host": 4608,
+      "jvm_args": "-XX:+UseParallelGC -XX:StringTableSize=100003",
+      "render_distance": 8,
+      "in_game_fallback": "/flywheel backend off (if Create 6 contraptions flicker)"
+    },
+    "ios_or_harmony_next": {
+      "strategy": "PC_STREAMING_ONLY",
+      "recommended_tools": [
+        "Sunshine + Moonlight",
+        "UU Remote"
+      ]
+    }
+  },
+  "files": [
+    {
+      "filename": "1_先装这个_FCL启动器_1.3.5.4_arm64.apk",
+      "size_bytes": 167228104,
+      "size_mb": 159.48,
+      "sha256": "acb53e2072621e7da5f51ade6ceee9ab58944b91acfbf0d621856d2f163df93d"
+    },
+    {
+      "filename": "2_再装这个_MobileGlues渲染插件_2.0.1.1.apk",
+      "size_bytes": 11524835,
+      "size_mb": 10.99,
+      "sha256": "63dce6e928b4089f3efcac972bd930efe508fa7ea9ca8ead5d6900bcbd6f76a0"
+    },
+    {
+      "filename": "3_导入FCL_噜服安卓精简版_v1.0.1.mrpack",
+      "size_bytes": 270911280,
+      "size_mb": 258.36,
+      "sha256": "ddf2df15c14846f4123f20622ea342add9a1aba2f29f8ccf9ac9f03296bacd51"
+    },
+    {
+      "filename": "噜服-安卓手机一键安装套件_v1.0.1.zip",
+      "size_bytes": 449667678,
+      "size_mb": 428.84,
+      "sha256": "822694adac88a367b4a8fdd4c69302f486b25087ed28fca1bd7c83a0cebb924a"
+    },
+    {
+      "filename": "安卓手机4步进服指南.txt",
+      "size_bytes": 2785,
+      "size_mb": 0.0,
+      "sha256": "a7a611a45105532b634e87999022e78a6c4c6d1b0309642b15650844eb6d1be1"
+    },
+    {
+      "filename": "多机型手机端AI_Agent自动化安装与调教指南.md",
+      "size_bytes": 18062,
+      "size_mb": 0.02,
+      "sha256": "d1e5899f60da6c034947e3e2ca15081e27a7b09164a6294457dcd4f90aae8fd1"
+    }
+  ]
+}

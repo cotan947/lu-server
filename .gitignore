@@ -1,0 +1,8 @@
+*.zip
+*.mrpack
+*.apk
+*.exe
+*.jar
+*.log
+.DS_Store
+Thumbs.db
