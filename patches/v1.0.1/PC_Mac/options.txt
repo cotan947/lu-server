@@ -82,7 +82,7 @@ key_key.carry.desc:key.keyboard.left.shift
 key_key.corpse.death_history:key.keyboard.unknown
 key_key.push_to_talk:key.keyboard.unknown
 key_key.whisper:key.keyboard.unknown
-key_key.mute_microphone:key.keyboard.f12
+key_key.mute_microphone:key.keyboard.right.control
 key_key.disable_voice_chat:key.keyboard.n
 key_key.hide_icons:key.keyboard.end
 key_key.voice_chat:key.keyboard.v
