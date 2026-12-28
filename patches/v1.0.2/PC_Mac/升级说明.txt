@@ -1,0 +1,5 @@
+✦ 噜服 v1.0.2 旧包 3 秒无损升级补丁（Windows / macOS）✦
+1. 完全退出 Minecraft 与启动器。
+2. 将本目录的 options.txt 与 servers.dat 复制到你的版本隔离目录：
+   （覆盖前可先备份自己的 options.txt；覆盖后闭麦键改为 右 Ctrl，服务器列表新增纯 IPv4 EasyTier 专线 10.144.144.1）
+3. 如需 6000×6000 预探索全图，请另行下载 Release 中的 LuServer-XaeroWorldMap-6000x6000-v1.0.2.zip 解压到版本目录选「替换」。

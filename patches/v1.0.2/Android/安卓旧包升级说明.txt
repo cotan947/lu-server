@@ -1,0 +1,4 @@
+✦ 噜服 v1.0.2 安卓旧包升级补丁（FCL）✦
+1. 完全退出 FCL 与游戏。
+2. 将本目录的 options.txt 与 servers.dat 复制到 /sdcard/FCL/.minecraft/versions/噜服-双子星安卓精简版/ 覆盖原文件。
+   （修复闭麦键冲突为 右 Ctrl，并在多人游戏预置 IPv6 流量直连 + 纯 IPv4 EasyTier 10.144.144.1 双入口）

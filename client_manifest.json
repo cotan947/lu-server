@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.1",
+  "release_version": "v1.0.2",
+  "updated_at": "2026-12-28",
+  "repository": "https://github.com/cotan947/lu-server",
+  "release_url": "https://github.com/cotan947/lu-server/releases/tag/v1.0.2",
+  "minecraft": {
+    "version": "1.20.1",
+    "loader": "Forge",
+    "loader_version": "47.4.32",
+    "java_major": 17,
+    "online_mode": false,
+    "whitelist_enabled": true,
+    "keep_inventory": true,
+    "voice_mute_key": "key.keyboard.right.control",
+    "pc_mod_count": 60,
+    "android_mod_count": 54,
+    "xaero_preexplored_range": "6000x6000 (144 regions, pre-baked for both hosts)"
+  },
+  "endpoints": {
+    "ipv6_primary": {
+      "label": "IPv6 / 手机4G·5G热点主入口（零额外软件直连）",
+      "host": "hikawa947.dns.army",
+      "mc_port": 25565,
+      "voice_udp_port": 24454,
+      "dashboard_url": "http://hikawa947.dns.army:8108",
+      "atlas_url": "http://hikawa947.dns.army:8108/atlas",
+      "bluemap_url": "http://hikawa947.dns.army:8108/bluemap/"
+    },
+    "ipv4_easytier": {
+      "label": "纯 IPv4 专线（校园网/老旧宽带，开启 EasyTier 后连）",
+      "host": "10.144.144.1",
+      "mc_port": 25565,
+      "voice_udp_port": 24454,
+      "dashboard_url": "http://10.144.144.1:8108",
+      "atlas_url": "http://10.144.144.1:8108/atlas",
+      "bluemap_url": "http://10.144.144.1:8108/bluemap/"
+    }
+  },
+  "easytier": {
+    "recommended_version": "v2.7.2",
+    "official_site_cn": "https://easytier.cn/",
+    "github_releases": "https://github.com/EasyTier/EasyTier/releases",
+    "public_node_uptime_page": "https://info.qtet.cn/uptime/easytier",
+    "network_name": "luserver-hikawa-mc",
+    "network_secret": "HikawaTwins947",
+    "virtual_subnet": "10.144.144.0/24",
+    "server_virtual_ip": "10.144.144.1",
+    "server_hostname": "luserver-host",
+    "client_dhcp": true,
+    "flags": {
+      "latency_first": true,
+      "enable_kcp_proxy": true
+    },
+    "bootstrap_peers": [
+      "udp://et-cn-02.kivotos.online:11010",
+      "tcp://183.230.36.171:11010",
+      "udp://et1.fuis.top:11010",
+      "tcp://easytier.weiai.org.cn:11010"
+    ],
+    "proxy_bypass_cidr": "10.144.144.0/24"
+  },
+  "assets": [
+    {
+      "name": "LuServer-Windows-Bundle-v1.0.2.zip",
+      "platform": "windows",
+      "size_bytes": 392957187,
+      "size_mb": 374.75,
+      "sha256": "db0aba0b28b4bb6628dd53256ff293254f8a573b91d8309a894a03740c495377",
+      "url": "https://github.com/cotan947/lu-server/releases/download/v1.0.2/LuServer-Windows-Bundle-v1.0.2.zip"
+    },
+    {
+      "name": "LuServer-macOS-Installer-v1.0.2.zip",
+      "platform": "macos",
+      "size_bytes": 425394290,
+      "size_mb": 405.69,
+      "sha256": "67cdec24a385af205210fdd3844b64826144797287dc300a9780e6995d041702",
+      "url": "https://github.com/cotan947/lu-server/releases/download/v1.0.2/LuServer-macOS-Installer-v1.0.2.zip"
+    },
+    {
+      "name": "LuServer-Android-AllInOne-v1.0.2.zip",
+      "platform": "android",
+      "size_bytes": 524633142,
+      "size_mb": 500.33,
+      "sha256": "e8b7f24abad97e71b712b1997422fe7561978daff7cf3ae074792987b6c4bf62",
+      "url": "https://github.com/cotan947/lu-server/releases/download/v1.0.2/LuServer-Android-AllInOne-v1.0.2.zip"
+    },
+    {
+      "name": "LuServer-CrossPlatform-v1.0.2.mrpack",
+      "platform": "cross_platform_mrpack",
+      "size_bytes": 375922834,
+      "size_mb": 358.51,
+      "sha256": "0b4f97ac2af780cdc96006200007388ff636b28f4355e0ad45418deff2b2402b",
+      "url": "https://github.com/cotan947/lu-server/releases/download/v1.0.2/LuServer-CrossPlatform-v1.0.2.mrpack"
+    },
+    {
+      "name": "LuServer-Android-Lite-v1.0.2.mrpack",
+      "platform": "android_mrpack",
+      "size_bytes": 340946707,
+      "size_mb": 325.15,
+      "sha256": "95da7c57a465a20cf338b4f12418f8cd31363aeaaade804bc56e99689101ff71",
+      "url": "https://github.com/cotan947/lu-server/releases/download/v1.0.2/LuServer-Android-Lite-v1.0.2.mrpack"
+    },
+    {
+      "name": "LuServer-XaeroWorldMap-6000x6000-v1.0.2.zip",
+      "platform": "xaero_upgrade_pack",
+      "size_bytes": 70030099,
+      "size_mb": 66.79,
+      "sha256": "9c476759df5c94c84234b1a88539b3d98ad73fea95db2d6d8779952ca003a032",
+      "url": "https://github.com/cotan947/lu-server/releases/download/v1.0.2/LuServer-XaeroWorldMap-6000x6000-v1.0.2.zip"
+    },
+    {
+      "name": "FCL-1.3.5.4-arm64.apk",
+      "platform": "android_launcher",
+      "size_bytes": 167228104,
+      "size_mb": 159.48,
+      "sha256": "acb53e2072621e7da5f51ade6ceee9ab58944b91acfbf0d621856d2f163df93d",
+      "url": "https://github.com/cotan947/lu-server/releases/download/v1.0.2/FCL-1.3.5.4-arm64.apk"
+    },
+    {
+      "name": "MobileGlues-2.0.1.1.apk",
+      "platform": "android_renderer",
+      "size_bytes": 11524835,
+      "size_mb": 10.99,
+      "sha256": "63dce6e928b4089f3efcac972bd930efe508fa7ea9ca8ead5d6900bcbd6f76a0",
+      "url": "https://github.com/cotan947/lu-server/releases/download/v1.0.2/MobileGlues-2.0.1.1.apk"
+    }
+  ]
+}

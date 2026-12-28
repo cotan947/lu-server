@@ -1,16 +1,21 @@
 {
-  "schema_version": "1.0",
-  "updated_at": "2026-12-27",
+  "schema_version": "1.1",
+  "updated_at": "2026-12-28",
+  "release_version": "v1.0.2",
   "server": {
     "name": "噜服 Lu Server",
     "address": "hikawa947.dns.army",
+    "ipv4_easytier_address": "10.144.144.1",
     "port": 25565,
     "minecraft_version": "1.20.1",
     "mod_loader": "Forge 47.4.32",
-    "network_protocol": "IPv6 Direct",
+    "network_protocol": "IPv6 Direct (primary) | EasyTier IPv4 10.144.144.1 (fallback)",
+    "dashboard_url": "http://hikawa947.dns.army:8108",
+    "dashboard_ipv4_url": "http://10.144.144.1:8108",
     "online_mode": false,
     "whitelist_note": "Case-sensitive player ID required",
-    "login_command": "/register <pwd> <pwd> (first join) | /login <pwd> (14-day session)"
+    "login_command": "/register <pwd> <pwd> (first join) | /login <pwd> (14-day session)",
+    "xaero_preexplored": "6000x6000 pre-baked for both hosts"
   },
   "packages": {
     "launcher_package": "com.tungsten.fcl",
@@ -92,16 +97,18 @@
       "sha256": "63dce6e928b4089f3efcac972bd930efe508fa7ea9ca8ead5d6900bcbd6f76a0"
     },
     {
-      "filename": "3_导入FCL_噜服安卓精简版_v1.0.1.mrpack",
-      "size_bytes": 270911280,
-      "size_mb": 258.36,
-      "sha256": "ddf2df15c14846f4123f20622ea342add9a1aba2f29f8ccf9ac9f03296bacd51"
+      "filename": "3_导入FCL_噜服安卓精简版_v1.0.2.mrpack",
+      "release_asset": "LuServer-Android-Lite-v1.0.2.mrpack",
+      "size_bytes": 340946707,
+      "size_mb": 325.15,
+      "sha256": "95da7c57a465a20cf338b4f12418f8cd31363aeaaade804bc56e99689101ff71"
     },
     {
-      "filename": "噜服-安卓手机一键安装套件_v1.0.1.zip",
-      "size_bytes": 449667678,
-      "size_mb": 428.84,
-      "sha256": "822694adac88a367b4a8fdd4c69302f486b25087ed28fca1bd7c83a0cebb924a"
+      "filename": "噜服-安卓手机一键安装套件_v1.0.2.zip",
+      "release_asset": "LuServer-Android-AllInOne-v1.0.2.zip",
+      "size_bytes": 524633142,
+      "size_mb": 500.33,
+      "sha256": "e8b7f24abad97e71b712b1997422fe7561978daff7cf3ae074792987b6c4bf62"
     },
     {
       "filename": "安卓手机4步进服指南.txt",

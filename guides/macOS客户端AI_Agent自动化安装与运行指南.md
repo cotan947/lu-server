@@ -2,7 +2,7 @@
 
 > **受众**：运行在 macOS（Apple Silicon M1/M2/M3/M4 或 Intel）上的 AI Agent  
 > **目标**：完成 **噜服（Lu Server）** `Minecraft Java 1.20.1 + Forge 47.4.32` 60-Mod 客户端的自动安装、macOS 专属防崩补丁、IPv6 连通性验证与顺利进服  
-> **最后更新**：2026-12-27 ｜ **适用分发包**：`噜服-群友一键进服包_v1.0.1.zip`（内含跨平台 `噜服-双子星客户端整合包_v1.0.1.mrpack`）
+> **最后更新**：2026-12-28 ｜ **适用分发包**：`LuServer-macOS-Installer-v1.0.2.zip` 或 `LuServer-CrossPlatform-v1.0.2.mrpack`（已内置双入口 `servers.dat`、`右 Ctrl` 闭麦键与 `6000×6000` Xaero 预探索全图）
 
 ---
 
@@ -18,10 +18,11 @@
 
 ### 服务器核心连接参数
 - **游戏版本**：`Minecraft 1.20.1` + `Forge 47.4.32`
-- **服务器直连域名**：`hikawa947.dns.army`（默认 TCP 端口 `25565`，**纯公网 IPv6 直连**）
-- **内置 3D 语音端口**：UDP `24454`（Simple Voice Chat，随域名直连）
+- **主入口（IPv6 / 手机热点直连）**：`hikawa947.dns.army`（TCP `25565`，UDP 语音 `24454`）
+- **纯 IPv4 备用专线（开启 EasyTier 后连）**：`10.144.144.1`（TCP `25565`，UDP 语音 `24454`，详见根目录 [`AGENT_AUTO_INSTALL.md`](../AGENT_AUTO_INSTALL.md)）
+- **实时网页观测台 / 3D 卫星图 / 无限种子地形图**：`http://hikawa947.dns.army:8108`（或 `http://10.144.144.1:8108`），加 `/atlas` 查看地形图
 - **验证模式**：`online-mode=false` + `white-list=true` + `Simple Login`（首次进服输入 `/register 密码 密码`，后续 `/login 密码`，14 天同 IP 免重输）
-- **安全与体验预设**：已全局开启 `keepInventory`（死亡不掉落）、`doImmediateRespawn`（秒重生），`.mrpack` 内已预置 **全键位零冲突 `options.txt`**、默认关闭光影与 DH（防止低配/macOS 启动卡死）
+- **安全与体验预设**：已全局开启 `keepInventory`（死亡不掉落）、`doImmediateRespawn`（秒重生），`v1.0.2` `.mrpack` 内已预置 **全键位零冲突 `options.txt`（闭麦键为 `右 Ctrl`）**、**双入口 `servers.dat`**、**`6000×6000` Xaero 预探索全图**，默认关闭光影与 DH（防止低配/macOS 启动卡死）
 
 > **关键认知（勿踩坑）**：压缩包 `噜服-群友一键进服包_v1.0.1.zip` 里的 `HMCL-3.17.3.exe` 仅限 Windows 使用，**macOS 直接忽略该 `.exe`**，只提取并使用里面的 **`噜服-双子星客户端整合包_v1.0.1.mrpack`**（100% 跨平台 Modrinth 格式）。
 
@@ -47,7 +48,7 @@ nc -6 -vz -G 5 hikawa947.dns.army 25565
 **完成标准（Step 1）**：
 1. 记录 `ARCH`（`arm64` 为 Apple Silicon M1–M4，`x86_64` 为 Intel）与 `RAM_GB`。
 2. `dig +short AAAA hikawa947.dns.army` 返回有效 IPv6 地址且 `nc -6` 返回 `succeeded!`。
-   - **若 `nc -6` 失败或无 IPv6**：先检查是否开启了代理软件（Clash / Surge / Shadowrocket / Quantumult X），将 `hikawa947.dns.army` 加入 `DIRECT` 直连规则或临时关闭系统代理/TUN 后重试；若校园网/公司 Wi-Fi 本身无 IPv6，提示用户临时改连手机 5G 热点（国内三大运营商 4G/5G 均默认分配公网 IPv6）。
+   - **若 `nc -6` 失败或无 IPv6**：先检查是否开启了代理软件（Clash / Surge / Shadowrocket / Quantumult X），将 `hikawa947.dns.army` 加入 `DIRECT` 直连规则或临时关闭系统代理/TUN 后重试；若校园网/公司 Wi-Fi 本身无 IPv6，可临时切手机 5G 热点，或**直接按根目录 [`AGENT_AUTO_INSTALL.md`](../AGENT_AUTO_INSTALL.md) §4 部署 EasyTier macOS 客户端并改连 `10.144.144.1`**！
 
 ---
 

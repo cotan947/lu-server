@@ -1,8 +1,8 @@
 # 噜服（Lu Server）多机型手机端 AI Agent 自动化安装与调教指南
 
-> **文档版本**：v1.0（2026-12-27 实机验证版）  
+> **文档版本**：v1.0.2（2026-12-28 实机验证版 · 已内置双入口 + `右 Ctrl` 闭麦键 + `6000×6000` Xaero 全图）  
 > **面向读者**：自动化部署 AI Agent（ADB / GUI Computer-Use / 手机助手 Agent）及人类玩家  
-> **目标服务端**：`hikawa947.dns.army`（Minecraft Java `1.20.1` · `Forge 47.4.32` · 公网 IPv6 直连 · `online-mode=false` + 白名单）  
+> **目标服务端**：主入口 `hikawa947.dns.army`（IPv6 / 5G 流量直连）｜纯 IPv4 Wi-Fi 专线 `10.144.144.1`（开 EasyTier App 后连）｜`Minecraft Java 1.20.1` · `Forge 47.4.32`  
 > **基准验证机型**：一加 13T（`PKX110` / 骁龙 8 至尊版 `SM8750` / Adreno 830 / 16GB RAM / ColorOS Android 16）实机进服通过
 
 ---
@@ -29,8 +29,8 @@
 | :---: | :--- | :---: | :--- | :--- |
 | 1 | `1_先装这个_FCL启动器_1.3.5.4_arm64.apk` | `159.48 MB` | `com.tungsten.fcl` | 官方原版签名 Fold Craft Launcher `1.3.5.4`（内置 ARM64 JRE 8/17/21/25 与 BMCLAPI 国内镜像） |
 | 2 | `2_再装这个_MobileGlues渲染插件_2.0.1.1.apk` | `10.99 MB` | `com.fcl.plugin.mobileglues` | 官方原版签名 OpenGL 4.6 → GLES 3.2 高性能渲染插件（装完即被 FCL 自动识别，无独立桌面图标或无需单开） |
-| 3 | `3_导入FCL_噜服安卓精简版_v1.0.1.mrpack` | `258.36 MB` | Modrinth `.mrpack` | **手机特调 54-Mod 离线整合包**：已剔除 6 个安卓崩溃源、已预填服务器 `hikawa947.dns.army`、已预置零冲突按键与低发热 `options.txt` |
-| 4 | `噜服-安卓手机一键安装套件_v1.0.1.zip` | `428.84 MB` | `ZIP_STORED` 归档 | 上述 1–3 文件 + 玩家四步指南的合并分发包，供聊天软件单文件传输 |
+| 3 | `LuServer-Android-Lite-v1.0.2.mrpack`（套件内名 `3_导入FCL_噜服安卓精简版_v1.0.2.mrpack`） | 见 `mobile_agent_manifest.json` | Modrinth `.mrpack` | **手机特调 54-Mod 离线整合包**：已剔除 6 个安卓崩溃源、预置双入口 `servers.dat`（IPv6 + `10.144.144.1`）、零冲突 `options.txt`（`右 Ctrl`）与 `6000×6000` Xaero 全图 |
+| 4 | `LuServer-Android-AllInOne-v1.0.2.zip`（套件包） | 见 `mobile_agent_manifest.json` | `ZIP_STORED` 归档 | 上述 1–3 文件 + 玩家四步指南 + 本 Agent 指南 + 纯 IPv4 PDF 的合并分发包 |
 | 5 | `安卓手机4步进服指南.txt` | `~3 KB` | UTF-8 文本 | 面向普通人类玩家的极简四步图文口诀 |
 | 6 | `mobile_agent_manifest.json` | `~5 KB` | UTF-8 JSON | 面向自动化 Agent 的机器可读参数表（含 SHA-256、各 SoC 档位 JVM 参数与 ADB 命令模板） |
 
@@ -62,7 +62,7 @@ adb shell grep MemTotal /proc/meminfo
 ```bash
 adb install -r "1_先装这个_FCL启动器_1.3.5.4_arm64.apk"
 adb install -r "2_再装这个_MobileGlues渲染插件_2.0.1.1.apk"
-adb push "3_导入FCL_噜服安卓精简版_v1.0.1.mrpack" /sdcard/Download/lu_mobile_v1.0.mrpack
+adb push "3_导入FCL_噜服安卓精简版_v1.0.2.mrpack" /sdcard/Download/lu_mobile_v1.0.2.mrpack
 ```
 - **首次启动 FCL 初始化**：
   1. 启动 `Fold Craft Launcher`，授予所有文件访问权限（`MANAGE_EXTERNAL_STORAGE`，用于读写 `/sdcard/FCL/.minecraft`）。
@@ -76,7 +76,7 @@ adb push "3_导入FCL_噜服安卓精简版_v1.0.1.mrpack" /sdcard/Download/lu_m
      - 无正版：选 **离线模式**，输入纯英文/数字 ID（**注意：若与 PC 端共用同一角色存档，ID 大小写必须 100% 一致**，例如 `cotan947`）。
    - **重要联动**：将最终使用的游戏 ID 提交给服务端管理员写入白名单（**必须使用 `OfflinePlayer:<ID>` 算法生成离线 v3 UUID**，详见服务端技术文档）。
 2. **导入本地整合包**：
-   - FCL 左侧导航点 **「下载」** → 顶部切至 **「整合包」** → 点击 **「安装本地整合包」** → 选择 `3_导入FCL_噜服安卓精简版_v1.0.1.mrpack`（或 `/sdcard/Download/lu_mobile_v1.0.mrpack`）。
+   - FCL 左侧导航点 **「下载」** → 顶部切至 **「整合包」** → 点击 **「安装本地整合包」** → 选择 `3_导入FCL_噜服安卓精简版_v1.0.2.mrpack`（或 `/sdcard/Download/lu_mobile_v1.0.2.mrpack`）。
    - 保持下载源为 **BMCLAPI / 平衡**，点击安装。包内 54 个 Mod、`servers.dat` 与零冲突 `options.txt` 已全量内置，FCL 仅需从国内镜像拉取约 30–60 秒的 1.20.1 原版音效/材质与 Forge 支持库。
 - **完成判据**：FCL 版本列表中出现 `噜服-双子星安卓精简版`，且其 `mods/` 目录下存在 54 个 `.jar` 文件、`servers.dat` 已就位。
 
